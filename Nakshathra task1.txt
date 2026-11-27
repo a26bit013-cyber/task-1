@@ -1,0 +1,48 @@
+1. chat gpt
+             
+            uses; *image creation
+                  *text editing
+                  * vedio editing
+                  * translation
+                  *education
+2.gemini ai
+        
+           uses; *education
+                 * writing
+                 * translation
+                 *coding       
+                 *research
+                 *productivity
+                 *problem solving
+3.canva
+            
+         uses;*graphic design
+              *poster making
+              *logo design 
+              *social media
+              * presentation
+4.meta ai
+   
+          uses;*voice chat
+               *summarization
+               *image creations 
+               *vedio editing
+               * career guidance 
+5.hugging face
+      
+          uses;*ai development
+               * image generation               
+               *model sharing 
+               * chatbots
+               *translation
+6. figma
+       
+          uses;*ui design
+               *ux design
+               * layout design
+               * icon design
+               * phototyping
+7,perplexity
+             uses;*information search
+                  * learning new skill
+                 * generating idea
